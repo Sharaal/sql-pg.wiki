@@ -20,3 +20,4 @@ There was some criteria I had in mind setting up these project:
 * Easy to use
 * Easy to automatically test, only if automatic tests are easy to write, a high coverage of the library and inside in the projects can be achieved
 * Small
+* Open for extensions. Own Tag Helpers can be written easily. That was a trade off, because that is also the only way to get issues with SQL Injections if added Tag Helpers aren't secure
