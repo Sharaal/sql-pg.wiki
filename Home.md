@@ -9,3 +9,14 @@ Special thanks to [gajus](https://github.com/gajus).
 I also wrote an own article which describes more reasons why these project was started:
 
 http://blog.sharaal.de/2019/03/12/knex-vs-alternatives.html
+
+## The principles behind the project
+
+There was some criteria I had in mind setting up these project:
+
+* The project is focused to be a query builder compatible to `pg`. For convenience methods are provided and because of security reasons an own `.query()` is provided. But the SQL Tag can also be used directly with `pg`'s `.query()`
+* Write an query should be as near as possible to native SQL
+* Secure by default. Using the SQL Tag together with `sql.query()` makes it nearly impossible to have SQL Injection issues
+* Easy to use
+* Easy to automatically test, only if automatic tests are easy to write, a high coverage of the library and inside in the projects can be achieved
+* Small
