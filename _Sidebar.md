@@ -4,7 +4,6 @@
 * [[Select]]
 * [[Update]]
 * [[Delete]]
-* [[Query]]
 * [[Transaction]]
 ### [[SQL Tag]]
 ### Tag Helpers
