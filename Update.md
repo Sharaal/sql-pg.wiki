@@ -1,0 +1,12 @@
+The return value is the count of the rows affected by the update located in `result.rowCount` of the `pg` result object.
+
+```javascript
+const rowCount = await sql.update(
+  'users',
+  { email: 'new email', name: 'new name' },
+  { email: 'old email', name: 'old name' }
+)
+
+// text: UPDATE "users" SET "email" = $1, "name" = $2 WHERE "email" = $3 AND "name" = $4
+// parameters: ['new email', 'new name', 'old email', 'old name']
+```
