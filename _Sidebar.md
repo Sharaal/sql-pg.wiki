@@ -19,4 +19,3 @@
 ### [[Extend sql-pg]]
 ### Syntax Highlighting
 * [[Atom]]
-### [[FAQ]]
