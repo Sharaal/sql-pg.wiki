@@ -1,3 +1,5 @@
+Be very careful if extending `sql-pg` with own Tag Helpers and focus on security to avoid SQL Injections. Tag Helpers have to care about them by escaping keys and use parameters for values.
+
 It's possible to define own fragment methods by adding them to the `sql` tag:
 
 ```javascript
