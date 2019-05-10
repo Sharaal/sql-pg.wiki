@@ -15,6 +15,7 @@
 * [[Limit]]
 * [[Offset]]
 * [[Pagination]]
+* [[If]]
 ### [[Nested Queries]]
 ### [[Extend sql-pg]]
 ### Syntax Highlighting
