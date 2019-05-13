@@ -7,6 +7,7 @@ const rowCount = await sql.update(
   { email: 'old email', name: 'old name' }
 )
 
-// text: UPDATE "users" SET "email" = $1, "name" = $2 WHERE "email" = $3 AND "name" = $4
+// text: UPDATE "users" SET "email" = $1, "name" = $2 
+//   WHERE "email" = $3 AND "name" = $4
 // parameters: ['new email', 'new name', 'old email', 'old name']
 ```
