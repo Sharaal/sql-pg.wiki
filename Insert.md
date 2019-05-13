@@ -26,7 +26,8 @@ const ids = await sql.insert(
   ]
 )
 
-// text: INSERT INTO "users" ("email", "name") VALUES ($1, $2), ($3, $4), ($5, $6) RETURNING "id"
+// text: INSERT INTO "users" ("email", "name") 
+//   VALUES ($1, $2), ($3, $4), ($5, $6) RETURNING "id"
 // parameters: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
 ```
 
