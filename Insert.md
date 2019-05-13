@@ -36,14 +36,19 @@ The return value is also an array if the given `rows` array contains only one ob
 ## Only insert specific keys
 
 ```javascript
-const id = await sql.insert(
+const ids = await sql.insert(
   'users',
-  { email: 'email', name: 'name', active: true },
+  [
+    { email: 'emailA', name: 'nameA', active: true },
+    { email: 'emailB', name: 'nameB', active: true },
+    { email: 'emailC', name: 'nameC', active: true }
+  ],
   { keys: ['email', 'name'] }
 )
 
-// text: INSERT INTO "users" ("email", "name") VALUES ($1, $2) RETURNING "id"
-// parameters: ['email', 'name']
+// text: INSERT INTO "users" ("email", "name") 
+//   VALUES ($1, $2), ($3, $4), ($5, $6) RETURNING "id"
+// parameters: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
 ```
 
 ## Returning another serial column
