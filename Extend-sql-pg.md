@@ -14,11 +14,13 @@ const user = { email: 'email' }
 const password = 'password'
 
 const result = await sql.query(sql`
-  INSERT INTO users (email, password) VALUES (${sql.values(user)}, ${sql.hash(password)})
+  INSERT INTO users (email, password) 
+    VALUES (${sql.values(user)}, ${sql.hash(password)})
 `)
 
 // text: INSERT INTO users (email, password) VALUES ($1, $2)
-// parameters: ['email', '$2b$10$ODInlkbnvW90q.EGZ.1Ale3YpOqqdn0QtAotg8q/JzM5HGky6Q2j6']
+// parameters: 
+//   ['email', '$2b$10$ODInlkbnvW90q.EGZ.1Ale3YpOqqdn0QtAotg8q/JzM5HGky6Q2j6']
 ```
 
 It's also possible to reuse existing fragments methods to define own ones:
@@ -26,17 +28,20 @@ It's also possible to reuse existing fragments methods to define own ones:
 ```javascript
 const bcrypt = require('bcrypt')
 
-sql.hash = (value, saltRounds = 10) => sql.values([bcrypt.nameSync(value, saltRounds)])
+sql.hash = (value, saltRounds = 10) => 
+  sql.values([bcrypt.nameSync(value, saltRounds)])
 
 const user = { email: 'email' }
 const password = 'password'
 
 const result = await sql.query(sql`
-  INSERT INTO users (email, password) VALUES (${sql.values(user)}, ${sql.hash(password)})
+  INSERT INTO users (email, password) 
+    VALUES (${sql.values(user)}, ${sql.hash(password)})
 `)
 
 // text: INSERT INTO users (email, password) VALUES ($1, $2)
-// parameters: ['email', '$2b$10$ODInlkbnvW90q.EGZ.1Ale3YpOqqdn0QtAotg8q/JzM5HGky6Q2j6']
+// parameters: 
+//   ['email', '$2b$10$ODInlkbnvW90q.EGZ.1Ale3YpOqqdn0QtAotg8q/JzM5HGky6Q2j6']
 ```
 
 If no parameter bindings needed, the shorthand can be used by returning directly the result object:
