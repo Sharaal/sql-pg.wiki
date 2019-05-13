@@ -33,6 +33,19 @@ const ids = await sql.insert(
 
 The return value is also an array if the given `rows` array contains only one object. It only depends on the datatype of `rows`.
 
+## Only insert specific keys
+
+```javascript
+const id = await sql.insert(
+  'users',
+  { email: 'email', name: 'name', active: true },
+  { keys: ['email', 'name'] }
+)
+
+// text: INSERT INTO "users" ("email", "name") VALUES ($1, $2) RETURNING "id"
+// parameters: ['email', 'name']
+```
+
 ## Returning another serial column
 
 ```javascript
