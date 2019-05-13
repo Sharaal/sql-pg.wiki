@@ -10,7 +10,10 @@ await client.transaction(async () => {
   )
   await sql.insert(
     'audits',
-    { type: 'user registration', message: `user with e-mail "${email}" and name "${name}" is registered with the ID ${id}` }
+    { 
+      type: 'user registration', 
+      message: `user with e-mail "${email}" and name "${name}" is registered with the ID ${id}` 
+    }
   )
 })
 ```
