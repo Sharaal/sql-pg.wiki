@@ -12,7 +12,7 @@ await client.transaction(async () => {
     'audits',
     { 
       type: 'user registration', 
-      message: `user with e-mail "${email}" and name "${name}" is registered with the ID ${id}` 
+      message: `user with e-mail "${email}", name "${name}" and ID ${id} is registered` 
     }
   )
 })
