@@ -5,7 +5,7 @@ const valuesList = [
 ]
 
 const result = await sql.query(sql`
-  INSERT INTO users (email, name) VALUES ${sql.values(valuesList)}
+  INSERT INTO users (email, name) VALUES ${sql.valuesList(valuesList)}
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2), ($3, $4)
@@ -21,7 +21,7 @@ const users = [
 ]
 
 const result = await sql.query(sql`
-  INSERT INTO users (email, name) VALUES ${sql.values(users)}
+  INSERT INTO users (email, name) VALUES ${sql.valuesList(users)}
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2), ($3, $4)
