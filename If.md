@@ -6,7 +6,7 @@ const page = 0
 
 const users = await sql.query(sql`
   SELECT email FROM users
-    ${sql.if(name, sql`WHERE name LIKE ${'%' + name + '%'}`, sql.pagination(page))}
+    ${sql.if(name, sql`WHERE name LIKE ${`%${name}%`}`, sql.pagination(page))}
 `)
 
 // text:
@@ -23,7 +23,7 @@ const page = 0
 
 const users = await sql.query(sql`
   SELECT email FROM users
-    ${sql.if(name, sql`WHERE name LIKE ${'%' + name + '%'}`, sql.pagination(page))}
+    ${sql.if(name, sql`WHERE name LIKE ${`%${name}%`}`, sql.pagination(page))}
 `)
 
 // text:
