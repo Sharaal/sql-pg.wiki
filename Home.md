@@ -5,7 +5,7 @@ Welcome to the sql-pg wiki!
 * The project is focused to be only a query builder and compatible to `pg` as database driver
   * Because of security reasons an own `.query()` is provided. It's only used to check if the `client` is set and the query was build with the sql tag
   * For convenience the CRUD methods are provided doing more than only building the query by executing it and extract the important information from the response object
-  * For migrations [knex](https://knexjs.org/#Migrations) is recommended
+  * For migrations `knex` is recommended
 * Write an query should be as near as possible to native SQL
 * Secure by default. Using the SQL Tag together with the own `.query()` makes it nearly impossible to have SQL Injection issues
 * Easy to use
