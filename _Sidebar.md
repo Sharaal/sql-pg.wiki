@@ -5,14 +5,8 @@
 * [[Update]]
 * [[Delete]]
 * [[Transaction]]
-### Query Methods
-* [[any/manyOrNone]]
-* [[many]]
-* [[oneOrNone]]
-* [[one]]
-* [[none]]
-* [[each]]
-* [[map]]
+### [[Query Methods]]
+### [[Processing Methods]]
 ### [[SQL Tag]]
 ### Tag Helpers
 * [[Key(s)]]
