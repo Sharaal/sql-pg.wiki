@@ -1,10 +1,18 @@
 ### [[Home]]
-### Methods
+### CRUD Methods
 * [[Insert]]
 * [[Select]]
 * [[Update]]
 * [[Delete]]
 * [[Transaction]]
+### Query Methods
+* [[any/manyOrNone]]
+* [[many]]
+* [[oneOrNone]]
+* [[one]]
+* [[none]]
+* [[each]]
+* [[map]]
 ### [[SQL Tag]]
 ### Tag Helpers
 * [[Key(s)]]
