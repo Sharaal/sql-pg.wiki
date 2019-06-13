@@ -1,7 +1,6 @@
 ### [[Home]]
 ### CRUD Methods
 * [[Insert]]
-* [[Select]]
 * [[Update]]
 * [[Delete]]
 * [[Transaction]]
