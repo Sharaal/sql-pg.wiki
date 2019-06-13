@@ -3,7 +3,6 @@
 * [[Insert]]
 * [[Update]]
 * [[Delete]]
-* [[Transaction]]
 ### [[Query Methods]]
 ### [[SQL Tag]]
 ### Tag Helpers
@@ -17,6 +16,7 @@
 * [[Pagination]]
 * [[If]]
 ### [[Nested Queries]]
+### [[Transaction]]
 ### [[Extend sql-pg]]
 ### Syntax Highlighting
 * [[Atom]]
