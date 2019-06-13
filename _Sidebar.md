@@ -3,7 +3,7 @@
 * [[Insert]]
 * [[Update]]
 * [[Delete]]
-### [[Query Methods]]
+### [[Select Methods]]
 ### [[SQL Tag]]
 ### Tag Helpers
 * [[Key(s)]]
