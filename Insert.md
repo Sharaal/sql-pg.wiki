@@ -64,4 +64,27 @@ const example = await sql.insert(
 // parameters: ['email', 'name']
 ```
 
+## Use SQL Tag inserting data
+
+```javascript
+const example = await sql.insert(
+  sql`INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "id"`
+)
+
+// text: INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "id"
+// parameters: []
+```
+
+## Use SQL Tag inserting data with another serial column
+
+```javascript
+const example = await sql.insert(
+  sql`INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "example"`,
+  { serialColumn: 'example' }
+)
+
+// text: INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "example"
+// parameters: []
+```
+
 The default serialColumn `id` can be changed by setting `sql.defaultSerialColumn`.
