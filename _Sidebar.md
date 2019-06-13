@@ -6,7 +6,6 @@
 * [[Delete]]
 * [[Transaction]]
 ### [[Query Methods]]
-### [[Processing Methods]]
 ### [[SQL Tag]]
 ### Tag Helpers
 * [[Key(s)]]
