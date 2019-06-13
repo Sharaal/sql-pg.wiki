@@ -1,3 +1,30 @@
+The return value is `result.rows` of the `pg` result object.
+
+## All columns
+
+```javascript
+const users = await sql.any(
+  'users',
+  { name: 'name' }
+)
+
+// text: SELECT "*" FROM "users" WHERE "name" = $1
+// parameters: ['name']
+```
+
+## Only the list of the given columns
+
+```javascript
+const users = await sql.any(
+  'users',
+  ['id', 'email', 'active'],
+  { name: 'name' }
+)
+
+// text: SELECT "id", "email", "active" FROM "users" WHERE "name" = $1
+// parameters: ['name']
+```
+
 ## any/manyOrNone, many
 
 If several rows needs to be selected, e.g. some validated users:
