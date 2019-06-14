@@ -17,6 +17,6 @@
 * [[If]]
 ### [[Nested Queries]]
 ### [[Transaction]]
-### [[Extend sql-pg]]
+### [[Writing Tag Helpers]]
 ### Syntax Highlighting
 * [[Atom]]
