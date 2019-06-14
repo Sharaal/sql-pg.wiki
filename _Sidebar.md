@@ -1,5 +1,5 @@
 ### [[Home]]
-### CRUD Methods
+### Manipulation Methods
 * [[Insert]]
 * [[Update]]
 * [[Delete]]
