@@ -31,7 +31,7 @@ const ids = await sql.insert(
 // parameters: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
 ```
 
-The return value is also an array if the given `rows` array contains only one object. It only depends on the datatype of the given parameter `rows`.
+The return value is also an array if the given `rows` array contains only one object.
 
 ## Only insert specific keys
 
