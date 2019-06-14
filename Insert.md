@@ -68,10 +68,15 @@ const example = await sql.insert(
 
 ```javascript
 const example = await sql.insert(
-  sql`INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "id"`
+  sql`
+    INSERT INTO "validated_users" 
+      SELECT "*" FROM "users" WHERE "validated" = 1 
+    RETURNING "id"
+  `
 )
 
-// text: INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "id"
+// text: INSERT INTO "validated_users" 
+//   SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "id"
 // parameters: []
 ```
 
@@ -79,11 +84,16 @@ const example = await sql.insert(
 
 ```javascript
 const example = await sql.insert(
-  sql`INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "example"`,
+  sql`
+    INSERT INTO "validated_users" 
+      SELECT "*" FROM "users" WHERE "validated" = 1 
+    RETURNING "example"
+  `,
   { serialColumn: 'example' }
 )
 
-// text: INSERT INTO "validated_users" SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "example"
+// text: INSERT INTO "validated_users" 
+//   SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "example"
 // parameters: []
 ```
 
