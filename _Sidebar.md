@@ -17,6 +17,7 @@
 * [[If]]
 ### [[Nested Queries]]
 ### [[Transaction]]
+### [[Value Formatter]]
 ### [[Writing Tag Helpers]]
 ### Syntax Highlighting
 * [[Atom]]
