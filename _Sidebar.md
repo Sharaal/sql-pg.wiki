@@ -6,7 +6,8 @@
 ### [[Selection Methods]]
 ### [[SQL Tag]]
 ### Tag Helpers
-* [[Key(s)]]
+* [[Table]]
+* [[Column(s)]]
 * [[Value(s)]]
 * [[Values List]]
 * [[Assignments]]
