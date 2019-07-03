@@ -23,14 +23,14 @@ const result = await sql.query(sql`
 // parameters: ['email', 'name']
 ```
 
-In that object case it's also possible to give a list of keys, which will be extracted:
+In that object case it's also possible to give a list of columns, which will be extracted:
 
 ```javascript
 const user = { email: 'email', name: 'name', active: true }
 
 const result = await sql.query(sql`
   INSERT INTO users (email, name) 
-    VALUES (${sql.values(user, { keys: ['email', 'name'] })})
+    VALUES (${sql.values(user, { columns: ['email', 'name'] })})
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2)
