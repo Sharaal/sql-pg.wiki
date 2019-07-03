@@ -43,7 +43,7 @@ const ids = await sql.insert(
     { email: 'emailB', name: 'nameB', active: true },
     { email: 'emailC', name: 'nameC', active: true }
   ],
-  { keys: ['email', 'name'] }
+  { columns: ['email', 'name'] }
 )
 
 // text: INSERT INTO "users" ("email", "name") 
