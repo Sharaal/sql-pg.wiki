@@ -1,9 +1,8 @@
 ```javascript
-const table = 'users'
 const columns = ['id', 'email']
 
 const result = await sql.query(sql`
-  SELECT ${sql.keys(columns)} FROM ${sql.key(table)}
+  SELECT ${sql.columns(columns)} FROM "users"
 `)
 
 // text: SELECT "id", "email" FROM "users"
@@ -16,7 +15,7 @@ If the parameter is an object (e.g. a user) the keys of the object will be used:
 const user = { id: 'id', email: 'email' }
 
 const result = await sql.query(sql`
-  SELECT ${sql.keys(user)} FROM users
+  SELECT ${sql.columns(user)} FROM users
 `)
 
 // text: SELECT "id", "email" FROM "users"
