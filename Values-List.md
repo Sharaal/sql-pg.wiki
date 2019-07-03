@@ -28,7 +28,7 @@ const result = await sql.query(sql`
 // parameters: ['emailA', 'nameA', 'emailB', 'nameB']
 ```
 
-In that object case it's also possible to give a list of keys, which will be extracted:
+In that object case it's also possible to give a list of columns, which will be extracted:
 
 ```javascript
 const users = [
@@ -38,7 +38,7 @@ const users = [
 
 const result = await sql.query(sql`
   INSERT INTO users (email, name) 
-    VALUES ${sql.valuesList(users, { keys: ['email', 'name'] })}
+    VALUES ${sql.valuesList(users, { columns: ['email', 'name'] })}
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2), ($3, $4)
