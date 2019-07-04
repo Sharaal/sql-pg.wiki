@@ -12,4 +12,4 @@ const rowCount = await sql.update(
 // parameters: ['new email', 'new name', 'old email', 'old name']
 ```
 
-`table` can also be given as an array with the `schema`.
+`table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
