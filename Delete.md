@@ -10,4 +10,4 @@ const rowCount = await sql.delete(
 // parameters: ['name']
 ```
 
-`table` can also be given as an array with the `schema`.
+`table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
