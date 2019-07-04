@@ -9,3 +9,5 @@ const rowCount = await sql.delete(
 // text: DELETE FROM "users" WHERE "name" = $1
 // parameters: ['name']
 ```
+
+`table` can also be given as an array with the `schema`.
