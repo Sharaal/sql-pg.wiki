@@ -50,3 +50,5 @@ const user = await sql.one(
 ```
 
 `oneOrNone` returns `undefined` instead of throwing an error if there is none row in the result.
+
+`table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
