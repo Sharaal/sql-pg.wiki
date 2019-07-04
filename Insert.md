@@ -98,3 +98,5 @@ const example = await sql.insert(
 ```
 
 The default serialColumn `id` can be changed by setting `sql.defaultSerialColumn`.
+
+`table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
