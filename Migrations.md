@@ -58,3 +58,7 @@ For local usage `dotenv` can be preloaded, e.g.:
 If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
 
 If there is a `pg.js` file found in the root directory of the project it will be used to get the initialised client. Otherwise a default will be used taking the connection string from the environment variable `DATABASE_URL`.
+
+## Table
+
+The migration script will create and maintain the table `migrations` to check which migration files are already executed.
