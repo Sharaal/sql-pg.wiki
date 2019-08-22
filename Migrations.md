@@ -1,6 +1,6 @@
 ## Directory
 
-The migration files needs to be in the directory `migrations` in the root level of the project.
+The migration files needs to be in the directory `migrations` in the root directory of the project.
 
 ## Formats
 
@@ -44,7 +44,7 @@ The name of the migration files needs to start with a number and can have also a
 
 ## CLI Command
 
-The migrate script use the environment variable `DATABASE_URL` to connect to the database. For local usage `dotenv` can be preloaded, e.g.:
+For local usage `dotenv` can be preloaded, e.g.:
 
 ```json
 {
@@ -54,3 +54,7 @@ The migrate script use the environment variable `DATABASE_URL` to connect to the
   }
 }
 ```
+
+If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
+
+If there is a `pg.js` file found in the root directory of the project it will be used to get the initialised client. Otherwise a default will be used taking the connection string from the environment variable `DATABASE_URL`.
