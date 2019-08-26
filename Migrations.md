@@ -1,6 +1,6 @@
 ## Directory
 
-The migration files needs to be in the directory `migrations` in the root directory of the project.
+The migration files needs to be in the directory `migrations`.
 
 ## Formats
 
@@ -40,7 +40,7 @@ module.exports = async client => {
 
 ## Filename
 
-The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users.sql`.The numbers of all migration files needs to be in an ascending order to get executed in the right order.
+The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users.sql`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
 
 ## CLI Command
 
@@ -57,7 +57,7 @@ For local usage `dotenv` can be preloaded, e.g.:
 
 If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
 
-If there is a `pg.js` file found in the root directory of the project it will be used to get the initialised client. Otherwise a default will be used taking the connection string from the environment variable `DATABASE_URL`.
+The Script will take the connection string from the environment variable `DATABASE_URL`. Alternatively it's possible to `require` the script and run it with an already initialised client.
 
 ## Table
 
