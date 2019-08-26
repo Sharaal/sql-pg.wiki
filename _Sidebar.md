@@ -19,5 +19,6 @@
 ### [[Nested Queries]]
 ### [[Transaction]]
 ### [[Writing Tag Helpers]]
+### [[Migrations]]
 ### Syntax Highlighting
 * [[Atom]]
