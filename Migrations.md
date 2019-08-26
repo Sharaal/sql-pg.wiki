@@ -57,7 +57,7 @@ For local usage `dotenv` can be preloaded, e.g.:
 
 If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
 
-The Script will take the connection string from the environment variable `DATABASE_URL`. Alternatively it's possible to `require` the script and run it with an already initialised client.
+The Script will take the connection string from the environment variable `DATABASE_URL`. Alternatively it's possible to create a `pg.js` file which exports the client instance.
 
 ## Table
 
