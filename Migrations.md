@@ -40,7 +40,7 @@ module.exports = async client => {
 
 ## Filename
 
-The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users.sql`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
+The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
 
 ## CLI Command
 
