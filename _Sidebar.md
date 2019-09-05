@@ -5,7 +5,7 @@
 * [[Delete]]
 ### [[Selection Methods]]
 ### [[SQL Tag]]
-### Tag Helpers
+### Available Tag Helpers
 * [[Table]]
 * [[Column(s)]]
 * [[Value(s)]]
