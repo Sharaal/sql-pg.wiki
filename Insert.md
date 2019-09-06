@@ -33,7 +33,7 @@ const ids = await sql.insert(
 
 The return value is also an array if the given `rows` array contains only one object.
 
-## Only insert specific keys
+## Only insert specific columns
 
 ```javascript
 const ids = await sql.insert(
