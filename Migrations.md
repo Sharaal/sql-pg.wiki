@@ -34,25 +34,19 @@ CREATE TABLE "users" {
   "password" CHAR (60),
   "validated" BOOLEAN DEFAULT 0
 };
-
-INSERT INTO "users" ("name", "email") VALUES ("Sharaal", "sql-pg@sharaal.de");
 ```
 
 * `.js` exporting an async function getting the `client`, e.g.:
 ```javascript
-module.exports = async sql => {
-  await sql.query(
-    sql`CREATE TABLE "users" {
-      "id" SERIAL NOT NULL PRIMARY KEY,
-      "name" VARCHAR (255) NOT NULL,
-      "email" VARCHAR (255) UNIQUE NOT NULL,
-      "password" CHAR (60),
-      "validated" BOOLEAN DEFAULT 0
-    }`
-  )
-
-  await sql.insert('users', { name: 'Sharaal', email: 'sql-pg@sharaal.de' })
-}
+module.exports = async sql => sql.query(
+  sql`CREATE TABLE "users" {
+    "id" SERIAL NOT NULL PRIMARY KEY,
+    "name" VARCHAR (255) NOT NULL,
+    "email" VARCHAR (255) UNIQUE NOT NULL,
+    "password" CHAR (60),
+    "validated" BOOLEAN DEFAULT 0
+  }`
+)
 ```
 
 ### Column and Updated At Helpers
