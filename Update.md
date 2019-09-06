@@ -16,6 +16,8 @@ const rowCount = await sql.update(
 
 ## Use SQL Tag updating data
 
+For more complex update queries the SQL Tag can be used.
+
 ```javascript
 const newEmail = 'new email'
 const newName = 'new name'
