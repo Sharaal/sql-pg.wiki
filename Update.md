@@ -13,3 +13,23 @@ const rowCount = await sql.update(
 ```
 
 `table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
+
+## Use SQL Tag updating data
+
+```javascript
+const newEmail = 'new email'
+const newName = 'new name'
+const oldEmail = 'old email'
+const oldName = 'old name'
+
+const rowCount = await sql.update(
+  sql`
+    UPDATE "users" SET "email" = ${newEmail}, "name" = ${newName}
+      WHERE "email" = ${oldEmail} AND "name" = ${oldName}
+  `
+)
+
+// text: UPDATE "users" SET "email" = $1, "name" = $2 
+//   WHERE "email" = $3 AND "name" = $4
+// parameters: ['new email', 'new name', 'old email', 'old name']
+```
