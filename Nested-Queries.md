@@ -1,3 +1,5 @@
+Nested Queries are supported by using SQL Tag queries as variables of other SQL Tag queries.
+
 ```javascript
 const state = 'active'
 const email = 'email'
