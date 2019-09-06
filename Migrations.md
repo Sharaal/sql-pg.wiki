@@ -46,6 +46,7 @@ module.exports = async sql => {
       "validated" BOOLEAN DEFAULT 0
     }`
   )
+
   await sql.insert('users', { name: 'Sharaal', email: 'sql-pg@sharaal.de' })
 }
 ```
@@ -92,6 +93,7 @@ module.exports = async (sql, { columns, updatedAt }) => {
       "validated" BOOLEAN DEFAULT 0
     }`
   )
+
   await sql.query(updatedAt('users'))
 }
 ```
