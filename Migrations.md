@@ -1,3 +1,20 @@
+## `pg` Connection
+
+The Script will take the connection string from the environment variable `DATABASE_URL`. 
+
+Alternatively it's possible to create a `pg.js` file which exports the client instance. In this case it's recommended to use this file also for the initialisation of the `sql-pg` instance:
+
+```javascript
+;(async () => {
+  const clientPath = path.join(process.cwd(), 'pg.js')
+  const client = require(clientPath)
+
+  await client.connect()
+
+  const sql = require('sql-pg')({ client })
+})()
+```
+
 ## Directory
 
 The migration files needs to be in the directory `migrations`.
@@ -56,8 +73,6 @@ For local usage `dotenv` can be preloaded, e.g.:
 ```
 
 If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
-
-The Script will take the connection string from the environment variable `DATABASE_URL`. Alternatively it's possible to create a `pg.js` file which exports the client instance.
 
 ## Table
 
