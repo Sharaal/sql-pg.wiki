@@ -51,30 +51,7 @@ module.exports = async sql => {
 }
 ```
 
-## Filename
-
-The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users(.sql/.js)`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
-
-## CLI Command
-
-For local usage `dotenv` can be preloaded, e.g.:
-
-```json
-{
-  "scripts": {
-    "migrate": "npx migrate",
-    "migrate:local": "npx -n='-r dotenv/config' migrate"
-  }
-}
-```
-
-If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
-
-## Table
-
-The migration script will create and maintain the table `migrations` to check which migration files are already executed.
-
-## Column Helpers
+### Column and Updated At Helpers
 
 Every table should have an `id` column defined as `SERIAL NOT NULL PRIMARY KEY` and also `created_at` and `updated_at` defined as `TIMESTAMPTZ NOT NULL DEFAULT NOW()`. The `updated_at` should also be automatically updated with the current timestamp if the row is changed, which can be tricky with PostgreSQL.
 
@@ -97,3 +74,26 @@ module.exports = async (sql, { columns, updatedAt }) => {
   await sql.query(updatedAt('users'))
 }
 ```
+
+## Filename
+
+The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users(.sql/.js)`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
+
+## CLI Command
+
+For local usage `dotenv` can be preloaded, e.g.:
+
+```json
+{
+  "scripts": {
+    "migrate": "npx migrate",
+    "migrate:local": "npx -n='-r dotenv/config' migrate"
+  }
+}
+```
+
+If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
+
+## Table
+
+The migration script will create and maintain the table `migrations` to check which migration files are already executed.
