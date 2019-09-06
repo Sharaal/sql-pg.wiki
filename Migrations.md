@@ -17,6 +17,10 @@ Alternatively it's possible to create a `pg.js` file which exports the client in
 
 The migration files needs to be in the directory `migrations`.
 
+## Filename
+
+The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users(.sql/.js)`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
+
 ## Formats
 
 There are two different formats for the migration files supported.
@@ -75,10 +79,6 @@ module.exports = async (sql, { columns, updatedAt }) => {
 }
 ```
 
-## Filename
-
-The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users(.sql/.js)`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
-
 ## CLI Command
 
 For local usage `dotenv` can be preloaded, e.g.:
@@ -94,6 +94,10 @@ For local usage `dotenv` can be preloaded, e.g.:
 
 If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
 
-## Table
+## Attention
 
 The migration script will create and maintain the table `migrations` to check which migration files are already executed.
+
+Also a trigger function named `trigger_set_timestamp` will be created and for every table which will use the Updated At Helper (including the `migrations` table itself) there will be a trigger created named `set_timestamp_${table}`.
+
+So be careful there are no name conflicts.
