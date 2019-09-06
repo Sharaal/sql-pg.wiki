@@ -6,9 +6,7 @@ Alternatively it's possible to create a `pg.js` file which exports the client in
 
 ```javascript
 ;(async () => {
-  const clientPath = path.join(process.cwd(), 'pg.js')
-  const client = require(clientPath)
-
+  const client = require(path.join(process.cwd(), 'pg.js'))
   await client.connect()
 
   const sql = require('sql-pg')({ client })
