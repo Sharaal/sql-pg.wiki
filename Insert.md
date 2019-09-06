@@ -66,6 +66,8 @@ const example = await sql.insert(
 
 ## Use SQL Tag inserting data
 
+For more complex insert queries the SQL Tag can be used.
+
 ```javascript
 const example = await sql.insert(
   sql`
