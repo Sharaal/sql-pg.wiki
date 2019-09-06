@@ -11,3 +11,20 @@ const rowCount = await sql.delete(
 ```
 
 `table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
+
+## Use SQL Tag deleting data
+
+For more complex delete queries the SQL Tag can be used.
+
+```javascript
+const name = 'name'
+
+const rowCount = await sql.delete(
+  sql`
+    DELETE FROM "users" WHERE "name" = ${name}
+  `
+)
+
+// text: DELETE FROM "users" WHERE "name" = $1
+// parameters: ['name']
+```
