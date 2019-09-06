@@ -1,4 +1,4 @@
-## `pg` Connection
+## Client
 
 The Script will take the connection string from the environment variable `DATABASE_URL`. 
 
