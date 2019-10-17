@@ -9,7 +9,7 @@ const id = await sql.insert(
 )
 
 // text: INSERT INTO "users" ("email", "name") VALUES ($1, $2) RETURNING "id"
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
 
 ## Multiple rows
@@ -28,7 +28,7 @@ const ids = await sql.insert(
 
 // text: INSERT INTO "users" ("email", "name") 
 //   VALUES ($1, $2), ($3, $4), ($5, $6) RETURNING "id"
-// parameters: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
+// values: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
 ```
 
 The return value is also an array if the given `rows` array contains only one object.
@@ -48,7 +48,7 @@ const ids = await sql.insert(
 
 // text: INSERT INTO "users" ("email", "name") 
 //   VALUES ($1, $2), ($3, $4), ($5, $6) RETURNING "id"
-// parameters: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
+// values: ['emailA', 'nameA', 'emailB', 'nameB', 'emailC', 'nameC']
 ```
 
 ## Returning another serial column
@@ -61,7 +61,7 @@ const example = await sql.insert(
 )
 
 // text: INSERT INTO "users" ("email", "name") VALUES ($1, $2) RETURNING "example"
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
 
 ## Use SQL Tag inserting data
@@ -79,7 +79,7 @@ const example = await sql.insert(
 
 // text: INSERT INTO "validated_users" 
 //   SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "id"
-// parameters: []
+// values: []
 ```
 
 ## Use SQL Tag inserting data combined with another serial column
@@ -96,7 +96,7 @@ const example = await sql.insert(
 
 // text: INSERT INTO "validated_users" 
 //   SELECT "*" FROM "users" WHERE "validated" = 1 RETURNING "example"
-// parameters: []
+// values: []
 ```
 
 The default serialColumn `id` can be changed by setting `sql.defaultSerialColumn`.
