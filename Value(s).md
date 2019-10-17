@@ -7,7 +7,7 @@ const result = await sql.query(sql`
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2)
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
 
 If the parameter is an object (e.g. a user) the values of the object will be used:
@@ -20,7 +20,7 @@ const result = await sql.query(sql`
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2)
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
 
 In that object case it's also possible to give a list of columns, which will be extracted:
@@ -34,5 +34,5 @@ const result = await sql.query(sql`
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2)
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
