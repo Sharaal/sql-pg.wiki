@@ -8,7 +8,7 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT * FROM users LIMIT 5
-// parameters: []
+// values: []
 ```
 
 The default fallbackLimit `10` can be changed by setting `sql.defaultFallbackLimit`.
