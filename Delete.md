@@ -7,7 +7,7 @@ const rowCount = await sql.delete(
 )
 
 // text: DELETE FROM "users" WHERE "name" = $1
-// parameters: ['name']
+// values: ['name']
 ```
 
 `table` can also be given as an array with the `schema`. Otherwise if it's defined the `defaultSchema` option will be used.
@@ -26,5 +26,5 @@ const rowCount = await sql.delete(
 )
 
 // text: DELETE FROM "users" WHERE "name" = $1
-// parameters: ['name']
+// values: ['name']
 ```
