@@ -6,6 +6,7 @@
 ### [[Selection Methods]]
 ### [[SQL Tag]]
 ### Available Tag Helpers
+* [[Identifier]]
 * [[Table]]
 * [[Column(s)]]
 * [[Value(s)]]
