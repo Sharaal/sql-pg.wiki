@@ -9,7 +9,7 @@ const result = await sql.query(sql`
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2), ($3, $4)
-// parameters: ['emailA', 'nameA', 'emailB', 'nameB']
+// values: ['emailA', 'nameA', 'emailB', 'nameB']
 ```
 
 If the parameter is an array of objects (e.g. list of users) the values of the objects will be used:
@@ -25,7 +25,7 @@ const result = await sql.query(sql`
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2), ($3, $4)
-// parameters: ['emailA', 'nameA', 'emailB', 'nameB']
+// values: ['emailA', 'nameA', 'emailB', 'nameB']
 ```
 
 In that object case it's also possible to give a list of columns, which will be extracted:
@@ -42,5 +42,5 @@ const result = await sql.query(sql`
 `)
 
 // text: INSERT INTO users (email, name) VALUES ($1, $2), ($3, $4)
-// parameters: ['emailA', 'nameA', 'emailB', 'nameB']
+// values: ['emailA', 'nameA', 'emailB', 'nameB']
 ```
