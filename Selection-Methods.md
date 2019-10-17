@@ -9,7 +9,7 @@ const users = await sql.any(
 )
 
 // text: SELECT "*" FROM "users" WHERE "name" = $1
-// parameters: ['name']
+// values: ['name']
 ```
 
 ## Only the list of the given columns
@@ -22,7 +22,7 @@ const users = await sql.any(
 )
 
 // text: SELECT "id", "email", "active" FROM "users" WHERE "name" = $1
-// parameters: ['name']
+// values: ['name']
 ```
 
 ## any/manyOrNone, many
