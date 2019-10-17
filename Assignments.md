@@ -6,5 +6,5 @@ const result = await sql.query(sql`
 `)
 
 // text: UPDATE users SET ("email", "name") = ($1, $2) WHERE id = 'id'
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
