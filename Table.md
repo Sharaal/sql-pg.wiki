@@ -6,7 +6,7 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT "*" FROM "users"
-// parameters: []
+// values: []
 ```
 
 It's also possible to define a schema by giving `table` as array, e.g.:
@@ -20,7 +20,7 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT "*" FROM "account"."users"
-// parameters: []
+// values: []
 ```
 
 If all tables are in the same schema, there is also the option `sql.defaultSchema`.
