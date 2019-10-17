@@ -6,7 +6,7 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT "id", "email" FROM "users"
-// parameters: []
+// values: []
 ```
 
 If the parameter is an object (e.g. a user) the keys of the object will be used:
@@ -19,5 +19,5 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT "id", "email" FROM "users"
-// parameters: []
+// values: []
 ```
