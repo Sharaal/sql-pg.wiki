@@ -33,6 +33,9 @@ If several rows needs to be selected, e.g. some validated users:
 const users = await sql.any(
   sql`SELECT "*" FROM "users" WHERE validated = true`
 )
+
+// text: SELECT "*" FROM "users" WHERE validated = true
+// values: []
 ```
 
 `manyOrNone` is an alias for `any`. 
@@ -47,6 +50,9 @@ If one row needs to be selected, e.g. a specific user:
 const user = await sql.one(
   sql`SELECT "*" FROM "users" WHERE "id" = 1`
 )
+
+// text: SELECT "*" FROM "users" WHERE "id" = 1
+// values: []
 ```
 
 `oneOrNone` returns `undefined` instead of throwing an error if there is none row in the result.
