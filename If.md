@@ -12,7 +12,7 @@ const users = await sql.query(sql`
 // text:
 //   SELECT name, email FROM users
 //     WHERE name LIKE $1
-// parameters: ['%raa%']
+// values: ['%raa%']
 ```
 
 or if no name is given, all users are selected supported with pagination:
@@ -29,7 +29,7 @@ const users = await sql.query(sql`
 // text:
 //   SELECT name, email FROM users
 //     LIMIT 10 OFFSET 0
-// parameters: []
+// values: []
 ```
 
 If the else case is omitted, nothing will be added in the falsy case.
