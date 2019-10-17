@@ -2,7 +2,15 @@
 
 The Script will take the connection string from the environment variable `DATABASE_URL`. 
 
-Alternatively it's possible to create a `pg.js` file which exports the client instance. In this case it's recommended to use this file also for the initialisation of the `sql-pg` instance:
+Alternatively it's possible to create a `pg.js` file which exports the client instance, e.g.: 
+
+```javascript
+const { Client } = require('pg')
+
+module.exports = new Client({ connectionString: 'postgres://postgres@localhost:5432/postgres' })
+```
+
+In this case it's recommended to use this file also for the initialisation of the `sql-pg` instance:
 
 ```javascript
 ;(async () => {
