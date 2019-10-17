@@ -6,5 +6,5 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT * FROM users WHERE "email" = $1 AND "name" = $2
-// parameters: ['email', 'name']
+// values: ['email', 'name']
 ```
