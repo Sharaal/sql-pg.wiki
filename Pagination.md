@@ -9,7 +9,7 @@ const result = await sql.query(sql`
 `)
 
 // text: SELECT * FROM users LIMIT 15 OFFSET 75
-// parameters: []
+// values: []
 ```
 
 The default pageSize `10` can be changed by setting `sql.defaultPageSize`.
