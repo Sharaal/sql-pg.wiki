@@ -2,7 +2,7 @@
 
 The Script will take the connection string from the environment variable `DATABASE_URL`. 
 
-Alternatively it's possible to create a `pg.js` file which exports the client instance, e.g.: 
+Alternatively it's possible to create a `pg.js` file which exports the client instance and will be used by the migration script if existing, e.g.: 
 
 ```javascript
 const { Client } = require('pg')
@@ -12,7 +12,7 @@ module.exports = new Client({
 })
 ```
 
-In this case it's recommended to use this file also for the initialisation of the `sql-pg` instance:
+In this case it's recommended to use this file also for the initialisation of the `sql-pg` instance in the app itself:
 
 ```javascript
 ;(async () => {
