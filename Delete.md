@@ -28,3 +28,5 @@ const rowCount = await sql.delete(
 // text: DELETE FROM "users" WHERE "name" = $1
 // values: ['name']
 ```
+
+Where `.delete()` throws an error if no conditions are given, `.deleteAll()` comes in place allowing to be called without conditions.
