@@ -35,3 +35,5 @@ const rowCount = await sql.update(
 //   WHERE "email" = $3 AND "name" = $4
 // values: ['new email', 'new name', 'old email', 'old name']
 ```
+
+Where `.update()` throws an error if no conditions are given, `.updateAll()` comes in place allowing to be called without conditions.
