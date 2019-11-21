@@ -21,3 +21,5 @@ const result = await sql.query(sql`
 // text: SELECT "id", "email" FROM "users"
 // values: []
 ```
+
+A column can also be a Tag Helper, which is used to support [[JSON Columns]].
