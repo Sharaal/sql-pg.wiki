@@ -17,6 +17,7 @@
 * [[Offset]]
 * [[Pagination]]
 * [[If]]
+* [[JSON Columns]]
 ### [[Nested Queries]]
 ### [[Transaction]]
 ### [[Writing Tag Helpers]]
