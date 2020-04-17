@@ -78,7 +78,6 @@ module.exports = async (sql, { columns, updatedAt }) => {
       "validated" BOOLEAN DEFAULT 0
     }`
   )
-
   await sql.query(updatedAt('users'))
 }
 ```
