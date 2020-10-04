@@ -1,27 +1,6 @@
-## Client
+## Connection
 
-The Script will take the connection string from the environment variable `DATABASE_URL`. 
-
-Alternatively it's possible to create a `pg.js` file which exports the client instance and will be used by the migration script if existing, e.g.: 
-
-```javascript
-const { Client } = require('pg')
-
-module.exports = new Client({ 
-  connectionString: 'postgres://postgres@localhost:5432/postgres' 
-})
-```
-
-In this case it's recommended to use this file also for the initialisation of the `sql-pg` instance in the app itself:
-
-```javascript
-;(async () => {
-  const client = require(path.join(process.cwd(), 'pg.js'))
-  await client.connect()
-
-  const sql = require('sql-pg')({ client })
-})()
-```
+The script will take the `client` and the `sql` tag from the `sql.js`. 
 
 ## Directory
 
