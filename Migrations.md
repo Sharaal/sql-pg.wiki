@@ -1,6 +1,6 @@
 ## Connection
 
-The script will take the `client` and the `sql` tag from the `sql.js`. 
+The script will take the `sql.js`. 
 
 ## Directory
 
