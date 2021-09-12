@@ -1,4 +1,6 @@
 ### [[Home]]
+### Initialization
+* [[sql.js]]
 ### Manipulation Methods
 * [[Insert]]
 * [[Update]]
