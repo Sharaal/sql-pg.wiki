@@ -10,6 +10,8 @@ The migration files needs to be in the directory `migrations`.
 
 The name of the migration files needs to start with a number and can have also a name, e.g. `201908221621-create-table-users(.sql/.js)`. The numbers of all migration files needs to be in an ascending order to get executed in the right order.
 
+There is a `migrate_make` (recommended to name it `migrate:make` in your user scripts) command available to create new migration files which get prefixed with the current unix timestamp.
+
 ## Formats
 
 There are two different formats for the migration files supported.
@@ -61,18 +63,18 @@ module.exports = async (sql, { columns, updatedAt }) => {
 }
 ```
 
-## CLI Command
-
-For local usage `dotenv` can be preloaded, e.g.:
+## CLI Commands
 
 ```json
 {
   "scripts": {
-    "migrate": "npx migrate",
-    "migrate:local": "npx -n='-r dotenv/config' migrate"
+    "migrate": "migrate",
+    "migrate:make": "migrate_name"
   }
 }
 ```
+
+For local usage, if `dotenv-safe` is available, it will be used.
 
 If the npm package `debug` is installed, it will be used and all outputs are labeled with `migrate`. Otherwise `console.log` is used.
 
