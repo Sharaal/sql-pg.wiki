@@ -11,6 +11,7 @@ module.exports = async () => {
   
   return { client, sql }
 }
+```
 
 And use it in your project:
 
